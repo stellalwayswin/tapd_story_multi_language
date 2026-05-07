@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi Language"
+  short_description: "Name localization keys consistently"
+  default_prompt: "Use $multi-language to generate localization keys for new product copy."
